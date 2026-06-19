@@ -1,0 +1,22 @@
+ terraform apply -var-file=envs/dev/dev.tfvars
+module.observability.aws_sns_topic.billing_alerts: Refreshing state... [id=arn:aws:sns:us-east-1:343147895833:finapi-billing-alerts]
+module.observability.aws_cloudwatch_log_group.finapi: Refreshing state... [id=/finapi/dev20260619050630401500000001]
+module.observability.aws_sns_topic.alerts: Refreshing state... [id=arn:aws:sns:us-east-2:343147895833:finapi-alerts]
+module.observability.aws_budgets_budget.monthly: Refreshing state... [id=343147895833:finapi-monthly-budget]
+module.observability.aws_sns_topic_subscription.billing_email: Refreshing state... [id=arn:aws:sns:us-east-1:343147895833:finapi-billing-alerts:25412d1e-3dc9-4602-9f4a-10ad23a5419c]
+module.observability.aws_cloudwatch_metric_alarm.estimated_charges: Refreshing state... [id=finapi-estimated-charges]
+module.observability.aws_sns_topic_subscription.email: Refreshing state... [id=arn:aws:sns:us-east-2:343147895833:finapi-alerts:c3856c5f-29be-42eb-b8af-bbfb4c00d41a]
+module.observability.aws_cloudwatch_metric_alarm.http_5xx: Refreshing state... [id=finapi-http-5xx]
+module.observability.aws_cloudwatch_metric_alarm.latency: Refreshing state... [id=finapi-latency]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration and found no differences, so no changes are needed.
+
+Apply complete! Resources: 0 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+billing_sns_topic_arn = "arn:aws:sns:us-east-1:343147895833:finapi-billing-alerts"
+log_group_name = "/finapi/dev20260619050630401500000001"
+sns_topic_arn = "arn:aws:sns:us-east-2:343147895833:finapi-alerts"
